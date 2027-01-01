@@ -1,0 +1,124 @@
+:root {
+  color-scheme: dark;
+
+  --gray-1: #11171d;
+  --gray-2: #161d24;
+  --gray-3: #1c252e;
+  --gray-4: #222d38;
+  --gray-5: #293542;
+  --gray-6: #34414f;
+  --gray-7: #455463;
+  --gray-8: #7d8da0;
+  --gray-9: #8d9bad;
+  --gray-10: #a7b4c4;
+  --gray-11: #cbd5e1;
+  --gray-12: #edf2f7;
+
+  --accent-1: #0c1b20;
+  --accent-2: #0e252b;
+  --accent-3: #12343b;
+  --accent-4: #17434c;
+  --accent-5: #1c535e;
+  --accent-6: #226470;
+  --accent-7: #2b7883;
+  --accent-8: #3995a3;
+  --accent-9: #58c7d4;
+  --accent-10: #7dd9e3;
+  --accent-11: #a5ecf2;
+  --accent-12: #d5f8fb;
+
+  --red-9: #ff7b72;
+  --red-11: #ffb4ad;
+  --green-9: #5fd6a2;
+  --green-11: #a3ecc9;
+  --amber-9: #f2c66d;
+  --amber-11: #f7dfa8;
+
+  --canvas: var(--gray-1);
+  --surface: var(--gray-2);
+  --surface-raised: var(--gray-3);
+  --surface-sunken: #0d1217;
+  --surface-hover: var(--gray-4);
+  --surface-pressed: var(--gray-5);
+  --border: var(--gray-6);
+  --border-hover: var(--gray-7);
+  --border-control: var(--gray-9);
+  --border-control-hover: var(--gray-10);
+  --text-1: var(--gray-12);
+  --text-2: var(--gray-11);
+  --accent: var(--accent-10);
+  --accent-hover: var(--accent-11);
+  --accent-subtle: var(--accent-3);
+  --accent-text: var(--accent-11);
+  --on-accent: var(--surface-sunken);
+  --focus: var(--accent-9);
+  --danger: var(--red-9);
+  --danger-text: var(--red-11);
+  --success: var(--green-9);
+  --success-text: var(--green-11);
+  --warning: var(--amber-9);
+  --warning-text: var(--amber-11);
+  --info: var(--accent-9);
+  --info-text: var(--accent-11);
+
+  --font-ui: "Segoe UI", system-ui, sans-serif;
+  --font-mono: "Cascadia Code", "SFMono-Regular", Consolas, monospace;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2.25rem;
+  --text-3xl: 3rem;
+  --leading-body: 1.55;
+  --leading-ui: 1.4;
+  --leading-display: 1.08;
+  --measure: 72ch;
+
+  --space-1: 2px;
+  --space-2: 4px;
+  --space-3: 8px;
+  --space-4: 12px;
+  --space-5: 16px;
+  --space-6: 24px;
+  --space-7: 32px;
+  --space-8: 40px;
+  --space-9: 48px;
+  --space-10: 64px;
+  --space-11: 80px;
+  --space-12: 96px;
+
+  --shell-max: 76rem;
+  --shell-margin: clamp(1rem, 5vw, 4rem);
+  --gutter: var(--space-5);
+
+  --radius-control: 6px;
+  --radius-container: 10px;
+  --radius-overlay: 12px;
+
+  --shadow-1: none;
+  --shadow-2: none;
+  --shadow-3: none;
+  --shadow-4: none;
+
+  --dur-fast: 150ms;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --focus-ring: 0 0 0 2px var(--canvas), 0 0 0 4px var(--focus);
+}
+
+@media (min-width: 600px) {
+  :root {
+    --gutter: var(--space-6);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
